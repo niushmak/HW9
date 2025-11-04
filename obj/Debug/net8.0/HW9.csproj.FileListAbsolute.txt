@@ -1,0 +1,4 @@
+C:\Users\Niusha\Desktop\HW9\obj\Debug\net8.0\HW9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niusha\Desktop\HW9\obj\Debug\net8.0\HW9.AssemblyInfoInputs.cache
+C:\Users\Niusha\Desktop\HW9\obj\Debug\net8.0\HW9.AssemblyInfo.cs
+C:\Users\Niusha\Desktop\HW9\obj\Debug\net8.0\HW9.csproj.CoreCompileInputs.cache
